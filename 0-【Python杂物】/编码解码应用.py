@@ -1,0 +1,9 @@
+name="落云烟"
+bts_name_gbk=name.encode("gbk")
+print(bts_name_gbk)
+str_name_gbk=bts_name_gbk.decode("gbk")
+print(str_name_gbk)
+bts_name_utf8=name.encode("utf-8")
+print(bts_name_utf8)
+str_name_utf8=bts_name_utf8.decode("utf-8")
+print(str_name_utf8)
